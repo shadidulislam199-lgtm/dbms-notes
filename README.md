@@ -16,6 +16,8 @@ Topics marked with `*` are important. Topics marked with `**` are very important
 
 ## 1. Basic Introduction
 
+[Read full notes](topics/01-basic-introduction.md)
+
 - 2-tier architecture
 - 3-tier architecture
 - 3-schema architecture `*`
@@ -87,6 +89,7 @@ Topics marked with `*` are important. Topics marked with `**` are very important
 - Multi-level index
   - B-tree
   - B+ tree
+
 ## Handwritten Notes
 
 ![DBMS overview](images/01-dbms-overview.jpg)
@@ -94,6 +97,7 @@ Topics marked with `*` are important. Topics marked with `**` are very important
 ![DBMS topics part 1](images/02-dbms-topics-part-1.jpg)
 
 ![DBMS topics part 2](images/03-dbms-topics-part-2.jpg)
+
 ## Author
 
 Md. Sajidul Islam
