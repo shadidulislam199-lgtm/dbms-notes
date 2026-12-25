@@ -8,6 +8,7 @@ My DBMS study notes. Each topic has its own folder.
 |---|---|---|
 | 00 | [Syllabus](00-syllabus/README.md) | 24 Dec 2026 |
 | 01 | [Basic Introduction](01-basic-introduction/README.md) | 25 Dec 2026 |
+| 02 | [File System vs DBMS](02-file-system-vs-dbms/README.md) | 25 Dec 2026 |
 
 ## Author
 
